@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+<!-- ScrollView para permitir scroll en el registro -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <!-- Layout principal dentro del ScrollView -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- EditText para nombre -->
+
+        <EditText
+            android:id="@+id/etNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/nombre"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="16dp"
+            android:autofillHints="name" />
+
+        <!-- EditText para correo -->
+
+        <EditText
+            android:id="@+id/etCorreo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/correo"
+            android:inputType="textEmailAddress"
+            android:layout_marginBottom="16dp"
+            android:autofillHints="emailAddress" />
+
+
+        <!-- EditText para contraseña -->
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/password"
+            android:inputType="textPassword"
+            android:layout_marginBottom="8dp"
+            android:autofillHints="password" />
+
+        <!-- TextView para mostrar requisitos de contraseña -->
+        <TextView
+            android:id="@+id/tvRequisitosPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAppearance="?android:attr/textAppearanceSmall"
+            android:layout_marginBottom="16dp"
+            android:textColor="@android:color/darker_gray"
+            android:textStyle="italic" />
+
+
+        <!-- EditText para confirmar contraseña -->
+
+        <EditText
+            android:id="@+id/etConfirmarPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/confirmar_password"
+            android:inputType="textPassword"
+            android:layout_marginBottom="24dp"
+            android:autofillHints="password" />
+
+        <!-- Botón para registrar -->
+
+        <Button
+            android:id="@+id/btnRegistrar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/registrar" />
+
+    </LinearLayout>
+</ScrollView>

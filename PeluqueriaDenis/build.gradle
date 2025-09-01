@@ -1,0 +1,4 @@
+// Archivo de build de nivel superior para configuración común a todos los módulos
+plugins {
+    alias(libs.plugins.android.application) apply false // Plugin de aplicación Android (no aplicado aquí)
+}
